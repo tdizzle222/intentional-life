@@ -1,0 +1,2 @@
+THE INTENTIONAL LIFE
+Upload all files in this folder to a static HTTPS host. For GitHub Pages: create a public repository, upload the files to its root, then Settings > Pages > Deploy from a branch > main / root > Save. Open the published URL in Safari on iPhone, Share > Add to Home Screen. The app stores entries locally, not on the host. Back up regularly. Do not upload your personal backup to the public repository.
